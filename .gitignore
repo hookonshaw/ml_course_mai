@@ -1,0 +1,18 @@
+# Local Python environment and notebook caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Only completed laboratory notebooks and their datasets are published
+*.pdf
+*.ppt
+*.pptx
+*_notes.md
+*_guide.md
+*_simple.md
+regression/README.md
+regression/sem01.ipynb
+output/
+tmp/
